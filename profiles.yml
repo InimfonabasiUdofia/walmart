@@ -1,0 +1,12 @@
+
+jaffle_shop:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      database: complete
+      schema: default
+      host: dbc-252159db-f831.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7b9a29e46acc4700
+      auth_type: oauth
+      threads: 16

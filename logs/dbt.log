@@ -1,0 +1,48 @@
+==================== 2026-08-04T08:17:50.050776Z | 019fcbd9-b0a8-7d60-8eb2-518f10ad7181 ====================
+08:17:50.247155 [info ]: Installing dbt project and profile setup
+08:17:50.763534 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+08:17:50.993291 [info ]: Success Project created successfully!
+08:17:50.994863 [info ]: Info Project name: jaffle_shop
+08:17:50.995494 [info ]: Info Project directory: jaffle_shop
+08:18:56.870950 [info ]: Info Setting up your profile...
+08:18:56.964921 [info ]: Loading ~/.dbt/profiles.yml
+08:18:57.446783 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+08:19:06.448267 [info ]: Info Creating new profile...
+08:40:33.303227 [info ]: Info Backup created at C:\Users\inimfonabasi\.dbt\profiles.yml.bkp
+08:40:33.394618 [info ]: Success Profile written to C:\Users\inimfonabasi\.dbt\profiles.yml
+08:40:33.450799 [info ]: Validating profile inputs, adapters, and connection
+
+08:40:33.456886 [info ]: dbt-fusion 2.0.0-preview.202
+08:40:33.612229 [info ]: Started loading project
+08:40:34.571473 [info ]: Loading ~/.dbt/profiles.yml
+08:40:34.950997 [info ]: Finished loading project [  1.34s]
+08:40:35.067780 [info ]: Started debugging
+08:40:35.068480 [info ]: Debugging profile: dev
+08:40:35.073729 [info ]: Debugging dbt version: 2.0.0-preview.202
+08:40:35.076172 [info ]: Debugging platform: windows x86_64 (windows)
+08:40:35.116084 [info ]: Debugging adapter type: databricks (remote)
+08:40:36.805195 [info ]: Debugging dependencies:
+  git: OK
+08:40:37.326777 [info ]: Debugging connection:
+  "schema": "default",
+  "host": "dbc-252159db-f831.cloud.databricks.com",
+  "http_path": "/sql/1.0/warehouses/7b9a29e46acc4700"
+08:42:16.461453 [info ]: Finished debugging [  1m41s]
+08:42:16.541090 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+failed to ping database: databricks: request error: error connecting: host=dbc-252159db-f831.cloud.databricks.com port=443, httpPath=/sql/1.0/warehouses/7b9a29e46acc4700: databricks: request error: open session request error: Post "https://dbc-252159db-f831.cloud.databricks.com:443/sql/1.0/warehouses/7b9a29e46acc4700": request error after 1 attempt(s): Post "https://dbc-252159db-f831.cloud.databricks.com:443/sql/1.0/warehouses/7b9a29e46acc4700": unable to get token source: timed out waiting for response from provider
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+08:42:24.598020 [info ]: New version available 2.0.0-preview.204 (run `dbt system update`)
+08:42:27.668060 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [24m 38s]
+==================== 2026-08-04T08:47:43.996158Z | 019fcbf5-1379-7123-9cbf-16a648bef87b ====================
+08:47:43.996508 [info ]: Installing dbt project and profile setup
+08:47:44.071342 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+08:47:44.325789 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+08:47:44.361868 [info ]: Success Project created successfully!
+08:47:44.362622 [info ]: Info Project name: jaffle_shop_1
+08:47:44.363233 [info ]: Info Project directory: jaffle_shop_1
